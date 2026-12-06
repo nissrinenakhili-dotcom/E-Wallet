@@ -22,15 +22,5 @@ public :
 	virtual ~Wallet();
 	bool memeDevise(const Wallet& D) const;
 	};
-
-
-
-
-
-
-
-
-// Méthode utilitaire interne pour comparer les devises lors d'un transfert (Partie B)
-bool memeDevise(const Wallet& autre) const;
    
 
